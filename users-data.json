@@ -1,0 +1,44 @@
+[
+  {
+    "id": "123456",
+    "name": "Игрок",
+    "email": "test@mail.ru",
+    "password": "123456",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+    "directions": ["MOBA", "FPS"],
+    "stats": {
+      "gamesPlayed": 42,
+      "wins": 28
+    },
+    "friends": ["789012"],
+    "friendRequests": []
+  },
+  {
+    "id": "789012",
+    "name": "Геймер",
+    "email": "gamer@mail.ru",
+    "password": "qwerty",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+    "directions": ["Battle Royale"],
+    "stats": {
+      "gamesPlayed": 15,
+      "wins": 7
+    },
+    "friends": ["123456"],
+    "friendRequests": []
+  },
+  {
+    "id": "345678",
+    "name": "Профессионал",
+    "email": "pro@mail.ru",
+    "password": "password",
+    "avatar": "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
+    "directions": ["MOBA", "FPS", "Карточные игры"],
+    "stats": {
+      "gamesPlayed": 156,
+      "wins": 112
+    },
+    "friends": [],
+    "friendRequests": []
+  }
+]
